@@ -20,18 +20,18 @@
     "@capacitor/ios": "8.6.2"
   },
   "devDependencies": {
-    "@capacitor/cli": "8.6.2",
+    "@capacitor/cli": "9.0.0",
     "@shadow-lingo/core": "workspace:*",
     "@shadow-lingo/shell": "workspace:*",
     "@tailwindcss/vite": "4.3.5",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "esbuild": "^0.28.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "tailwindcss": "4.3.5",
-    "vite": "8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "8.4.0",
+    "vitest": "^5.1.2"
   },
   "author": "Hoang Tu",
   "homepage": "https://github.com/hoangtularva/shadow-lingo"
